@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Purrsuit Privacy Policy</h1>
-<p class="updated">Last updated: November 14, 2026</p>
+<p class="updated">Last updated: December 8, 2026</p>
 
 <p>Purrsuit is a cozy cat runner game for Android, made by Gausaa Games ("we", "us"). This policy explains what
 happens to your information when you play it, who handles it, and the choices you have.</p>
@@ -31,8 +31,9 @@ happens to your information when you play it, who handles it, and the choices yo
 <p><strong>In short:</strong> most of Purrsuit stays on your device. The optional LEADERBOARD and lounge visits use
 our own small server: if you choose to show your Cat Lounge there, other players can see your Google Play Games name,
 your lounge and your best distances. While you are signed in to Google Play Games, the cloud save keeps a copy of
-your progress and settings on that server, so a new phone has them; you can turn it off in Settings. The optional video ads, the purchases and the optional Google Play Games
-achievements are handled by Google, as described below. We run no analytics or tracking of our own. To delete your
+your progress and settings on that server, so a new phone has them; you can turn it off in Settings. The game currently shows no ads. Purchases and the optional Google Play Games
+achievements are handled by Google, as described below; our server checks each purchase with Google (see
+<a href="#fair">Fair play</a>). We run no analytics or tracking of our own. To delete your
 data, see <a href="#delete">Deleting your data</a>.</p>
 </div>
 
@@ -40,28 +41,19 @@ data, see <a href="#delete">Deleting your data</a>.</p>
 <p>Only what the optional LEADERBOARD needs, and only after you open it and agree to the lounge rules (see
 <a href="#online">Online lounges and the LEADERBOARD</a>); and, while you are signed in to Google Play Games, a copy of
 your progress and settings for the cloud save (see <a href="#cloud">Cloud save</a>). We never ask for your e-mail address or your real name, and
-we never sell your information. Everything else that leaves your device goes to Google: for the optional video ads,
-for purchases, and for Google Play Games if you use it.</p>
+we never sell your information. Everything else that leaves your device goes to Google: for purchases, and for
+Google Play Games if you use it.</p>
 
-<h2>Optional video ads (Google AdMob)</h2>
-<p>You can choose to watch a short video ad to get a Paw Gem or to continue a run. Videos only play when you tap to
-watch one. There are no banner ads and no ads that interrupt play.</p>
-<p>The videos come from Google AdMob. To show and measure ads and to prevent fraud, Google may collect information
-from your device, such as its advertising ID, an approximate location based on your IP address, information about
-the device and the app, and how you interact with the ads. This happens when the game gets a video ready and when
-you watch one. Google's handling of this data is described in
-<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that
-use our services</a> and in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<p>Where the law requires it (for example in the European Economic Area, the UK and Switzerland), the game shows
-Google's consent form before any ads are prepared, and ads are shown according to your choice. You can change your
-choice at any time in <strong>Settings &gt; Ad privacy choices</strong>. You can also reset your advertising ID, or
-turn off ad personalization, in your Android device settings. We ask Google to limit the ads to content suitable
-for general audiences (Google's PG rating or lower).</p>
+<h2>Ads</h2>
+<p>Purrsuit shows no ads. Since version 1.3.3 the game contains no advertising software: it does not use your
+device's advertising ID and shows no consent form for ads. (Versions up to 1.3.2 included Google AdMob for optional
+reward videos. If you still have one of those, update the game.)</p>
 
 <h2>In-app purchases (Google Play)</h2>
 <p>Paw Gem packs and the Starter Pack are sold through Google Play. Google handles the payment: we never see your
 payment details. Google Play tells the game which product was bought, so the game can deliver it and confirm the
-purchase to Google. This confirmation stays on your device and is not sent to us. Google's handling of your data is
+purchase to Google. While the cloud save is on, the game also shows the purchase to our server, which checks it with
+Google (see <a href="#fair">Fair play</a>). Google's handling of your data is
 covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>Google Play Games (optional)</h2>
@@ -126,13 +118,34 @@ Paw Gems, cats, collars, upgrades, lounge decorations and where they stand, miss
 settings (sound, language, vibration and the like; not the ones that belong to one phone, such as picture quality, and
 not your photos); the same fish, gems and owned things as a list; your save as it was at the start of each of the last
 14 days; and for each in-app purchase a fingerprint (SHA-256) of Google Play's purchase token, which pack it was and
-when, so that what you bought is never lost or counted twice. No payment details: those stay with Google Play.</li>
+when, so that what you bought is never lost or counted twice. With each purchase we also keep Google Play's order number
+(the GPA.… number on Google's receipt) and how many Paw Gems it paid, with your gems right after it, so that we can
+answer a question about a purchase and see whether gems bought in the last 14 days have been spent if you ask to
+withdraw from a purchase. No payment details: those stay with Google Play.</li>
 <li><strong>Who sees it:</strong> only you, through the game, and us.</li>
 <li><strong>Why:</strong> so that you keep your progress and what you bought when you change or lose your phone.</li>
 <li><strong>Where:</strong> on Cloudflare, as for the online lounges above.</li>
 <li><strong>How long:</strong> until you delete it. A cloud save nobody uses for a year is deleted.</li>
-<li><strong>Deleting:</strong> see <a href="#delete">Deleting your data</a>.</li>
+<li><strong>Your account ID:</strong> Settings shows your Gausaa Games account id under the cloud save (ID g_…; a tap
+copies it). Name it when you write to us about your data, so we can find it.</li>
+<li><strong>Deleting:</strong> see <a href="#delete">Deleting your data</a>. A deletion is complete in our database's
+backups within 7 days.</li>
 </ul>
+
+<h2 id="fair">Fair play</h2>
+<p>To keep the LEADERBOARD, the lounges and purchases fair, our server checks each purchase with Google Play: while
+the cloud save is on, the game sends Google Play's purchase token for it, our server asks Google whether the purchase
+was paid, and keeps only a fingerprint (SHA-256) of the token with Google's answer, including whether the purchase was
+later refunded. If Google refunds a purchase, or never knew it, the Paw Gems it paid are taken back from your game,
+once and never below zero.</p>
+<p>An account may be paused from the online features (sending runs and your lounge to the LEADERBOARD, leaving paws,
+the cloud save) for cheating there or in purchases. We keep the reason, when the pause was set and by whom.
+Single-player play is never paused, and Settings shows ONLINE: PAUSED with your account ID while a pause lasts. To ask
+why, or to appeal, write to <a href="mailto:gausaa.games@gmail.com">gausaa.games@gmail.com</a> with that ID: we answer
+within 30 days.</p>
+<p>If you delete your account, a record of a pause and of the purchases checked is kept for 12 months in a form that
+no longer names the account (a hash of its ID), so that a deleted account cannot simply start again, and is then
+deleted. Deleted data may remain in our database's backups for up to 7 days.</p>
 
 <h2>What stays on your device</h2>
 <p>Your progress (fish, Paw Gems, cats, collars, upgrades, lounge decorations, missions and statistics), your settings
@@ -143,7 +156,8 @@ reinstall the game; you can turn backups off in Android's settings. Without the 
 or clearing its data in Android's settings, deletes it from your device.</p>
 
 <h2 id="delete">Deleting your data</h2>
-<p>Purrsuit by Gausaa Games keeps data about you on a server of ours only if you use the LEADERBOARD. You can delete
+<p>Purrsuit by Gausaa Games keeps data about you on a server of ours only if you use the LEADERBOARD or the cloud
+save. You can delete
 all of it, and what the game leaves with you and with Google, yourself at any time:</p>
 <ul>
 <li><strong>Your LEADERBOARD data:</strong> in the game, LEADERBOARD &gt; MY LOUNGE. SHOW MY LOUNGE off takes your
@@ -163,31 +177,33 @@ server at once, with its daily copies and purchase fingerprints; your progress o
 Games account deletes it too: Settings &gt; DELETE MY GAUSAA ACCOUNT (tap twice), which also deletes your online
 accounts in our other games. Another phone that still had the cloud save on does not bring it back: it turns its own
 off. If you can no longer open the game on that phone: install it again, sign in to the same Play Games account and
-delete it there (we keep no e-mail or name with a cloud save, so we cannot find it from a message).</li>
+delete it there. We keep no e-mail or name with a cloud save, so to ask us instead, e-mail us the account ID that
+Settings shows under the cloud save (ID g_…) or the order number of a purchase (GPA.…, on Google Play's receipt). A
+deletion is complete in our database's backups within 7 days.</li>
 <li><strong>Your progress, settings and photos on your device:</strong> uninstall Purrsuit, or clear its storage
 (Android's Settings &gt; Apps &gt; Purrsuit &gt; Storage &gt; Clear storage). They are deleted at once.</li>
 <li><strong>Your Android backup of the game,</strong> if Android backup is on: it belongs to your Google Account,
 where you can delete your device backups (Google Drive &gt; Backups).</li>
-<li><strong>Ad data:</strong> reset or delete your advertising ID in your Android device settings, and use
-<a href="https://myadcenter.google.com/">My Ad Center</a>. Purchase records are kept by Google Play in your
-<a href="https://myaccount.google.com/">Google Account</a>.</li>
+<li><strong>Purchase records</strong> are kept by Google Play in your
+<a href="https://myaccount.google.com/">Google Account</a>. What our server keeps of a purchase is deleted with your
+cloud save or account, except the record described under <a href="#fair">Fair play</a>.</li>
 </ul>
 <p>Google may keep data as the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> describes.
 Questions: <a href="mailto:gausaa.games@gmail.com">gausaa.games@gmail.com</a>.</p>
 
 <h2>Legal basis (EEA, UK and Switzerland)</h2>
-<p>Where your consent is required, ads are prepared and shown on the basis of the consent you give in Google's consent
-form, which you can withdraw at any time in Settings &gt; Ad privacy choices. Purchases are processed to perform the
-contract for the item you buy. Google Play Games is used only if you choose to sign in to it, to provide the
+<p>Purchases are processed to perform the
+contract for the item you buy, and checked with Google on the basis of our legitimate interest in preventing fraud
+(see <a href="#fair">Fair play</a>). Google Play Games is used only if you choose to sign in to it, to provide the
 achievements and leaderboards you ask for. The LEADERBOARD's data is processed to provide the boards and lounge visits
 you choose to use after agreeing to the lounge rules, and to keep them kind (reports and blocks).</p>
 
 <h2>Your rights</h2>
-<p>We hold the data above only while you use the LEADERBOARD: you can see it in the game, delete it there, or ask us
-by e-mail to look it up, correct it, export it or delete it. For the data Google processes for ads, purchases and Play
+<p>We hold the data above only while you use the LEADERBOARD or the cloud save: you can see it in the game, delete it
+there, or ask us by e-mail to look it up, correct it, export it or delete it (for the cloud save, name the account ID
+Settings shows, or a purchase's order number). For the data Google processes for purchases and Play
 Games, you can use the steps in <a href="#delete">Deleting your data</a> and the controls in your
-<a href="https://myaccount.google.com/">Google Account</a> and <a href="https://myadcenter.google.com/">My Ad
-Center</a>. You can always contact us with any privacy question, and you have the right to complain to your local
+<a href="https://myaccount.google.com/">Google Account</a>. You can always contact us with any privacy question, and you have the right to complain to your local
 data protection authority.</p>
 
 <h2>Children</h2>
